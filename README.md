@@ -109,7 +109,7 @@ None yet. Please let me know if you encounter anything.
 
 ## Version history
 
-- **0.5.0** TBD
+- **0.5.0** 2026-12-18
   - Add `sort` function to JsonObject for arrays (including arrays of objects).
   - Add filter support for the `set` command.
   - Add filter chaining.
@@ -119,6 +119,8 @@ None yet. Please let me know if you encounter anything.
   - Add `getKeys` and `operator<<` to JsonObject.
   - Fix bug in pipe handling (filters), that caused original data to be overwritten.
   - Fix `set` command to properly handle arrays and objects being returned via filters.
+  - Add `port` argument to static `HttpServer::run` method.
+  - Fix a small bug in handling files in form data.
 
 - **0.4.1** 2026-09-26
   - Patched workflow file to use Ubuntu-26.04 because of C++23 requirement.
