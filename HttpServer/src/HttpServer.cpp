@@ -62,7 +62,7 @@ cppflask::JsonObject createForm(const httplib::MultipartFormData& form) {
         fileJson.set("content", file.second.content);
         fileJson.set("filename", file.second.filename);
         fileJson.set("content_type", file.second.content_type);
-        result.set("files/" + std::to_string(filesIndex), fileJson);
+        result.set("files/" + std::to_string(filesIndex++), fileJson);
     }
     return result;
 }
