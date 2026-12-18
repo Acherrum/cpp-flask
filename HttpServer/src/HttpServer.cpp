@@ -161,7 +161,7 @@ namespace cppflask {
         return _stopSignal.get_future();
     }
 
-    void HttpServer::run(IRouter &router) {
+    void HttpServer::run(IRouter &router, int port) {
 
         static HttpServer server{router};
 
@@ -173,7 +173,7 @@ namespace cppflask {
         std::signal(SIGINT, catchSignal);
         std::signal(SIGTERM, catchSignal);
 
-        server.start();
+        server.start(port);
 
         auto promise = server.getStopSignal();
         promise.wait();

@@ -25,8 +25,9 @@ namespace cppflask {
          * Convenience function to simply run a server.
          * This method will create a default server, start it and wait for the stop to be called.
          * @param router
+         * @param port
          */
-        static void run(IRouter& router);
+        static void run(IRouter& router, int port = 8080);
 
     private:
         std::unique_ptr<httplib::Server> _server;
